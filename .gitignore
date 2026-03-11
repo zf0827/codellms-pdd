@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Logs
+logs/
+
+# Ignore all files in source/ except dataset and dataset_demut
+baseset/
+dataset/
+result/
+source/*
+!source/dataset/
+!source/dataset_demut/
+
+# Shell scripts (except run_exp.sh)
+*.sh
+!run_exp.sh
+
+# Markdown files (except README.md)
+*.md
+!README.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
